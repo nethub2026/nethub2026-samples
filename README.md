@@ -13,8 +13,8 @@ C# / .NET / GitHub 関連テーマを中心に、韓国語版・日本語版動�
 | 주제 / テーマ | 한국어 | 日本語 | 샘플코드 / サンプル |
 |---|---|---|---|
 | ASP.NET Core 미들웨어 파이프라인 심층 분석 | [YouTube](https://youtu.be/h-EaLk5IG24) | [YouTube](https://youtu.be/V2IHe-cWJOM) | [aspnetcore-middleware](./aspnetcore-middleware) |
-| IIS 보안 이슈 총정리 (2026년 12월) | 업로드 예정 | アップロード予定 | [iis-security-2026](./iis-security-2026) |
-| Java와 C# SAST·DAST 제대로 쓰기 | 업로드 예정 | アップロード予定 | [sast-dast-java-csharp](./sast-dast-java-csharp) |
+| IIS 보안 이슈 총정리 (2026년 12월) | [YouTube](https://youtu.be/2WAkAPUTzBQ) | [YouTube](https://youtu.be/Y2YKzjZqjL8) | [iis-security-2026](./iis-security-2026) |
+| Java와 C# SAST·DAST 제대로 쓰기 | [YouTube](https://youtu.be/BOvCcQPWQvU) | [YouTube](https://youtu.be/hpNOtxVqJWA) | [sast-dast-java-csharp](./sast-dast-java-csharp) |
 
 ---
 
@@ -58,8 +58,8 @@ ASP.NET CoreのすべてのHTTPリクエストはミドルウェアパイプラ�
 
 ## 2. IIS 보안 이슈 총정리 (2026년 12월)
 
-- 한국어판: 업로드 예정
-- 日本語版: アップロード予定
+- 한국어판: https://youtu.be/2WAkAPUTzBQ
+- 日本語版: https://youtu.be/Y2YKzjZqjL8
 - 샘플코드: [iis-security-2026](./iis-security-2026)
 
 2026년 12월, 마이크로소프트 IIS 관련 취약점 3건이 연달아 공개됐습니다.
@@ -100,8 +100,8 @@ ASP.NET CoreのすべてのHTTPリクエストはミドルウェアパイプラ�
 
 ## 3. Java와 C# SAST·DAST 제대로 쓰기
 
-- 한국어판: 업로드 예정
-- 日本語版: アップロード予定
+- 한국어판: https://youtu.be/BOvCcQPWQvU
+- 日本語版: https://youtu.be/hpNOtxVqJWA
 - 샘플코드: [sast-dast-java-csharp](./sast-dast-java-csharp)
 
 보안 도구를 붙였는데 경고만 수백 개 쌓이고 아무도 안 보는 상황, 익숙하시죠?

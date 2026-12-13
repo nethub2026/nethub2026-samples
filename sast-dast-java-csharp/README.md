@@ -3,8 +3,8 @@
 영상 「Java와 C# SAST·DAST 제대로 쓰기 | 좋은 코드와 Internal·External DAST 구분까지」의
 샘플코드와 도구 설정 예제입니다.
 
-- 한국어판: 업로드 예정 (링크는 업로드 후 여기에 추가)
-- 日本語版: アップロード予定（リンクはアップロード後に追加）
+- 한국어판: https://youtu.be/BOvCcQPWQvU
+- 日本語版: https://youtu.be/hpNOtxVqJWA
 
 보안 도구를 붙였는데 경고만 수백 개 쌓이고 아무도 안 보는 상황, 익숙하시죠?
 이 폴더는 그 상황을 피하기 위한 실무 기준을 코드와 설정으로 보여줍니다.
@@ -172,8 +172,8 @@ sast-dast-java-csharp/
 動画「JavaとC#のSAST・DAST入門 | 良いコードとInternal・External DASTの使い分け」の
 サンプルコードとツール設定例です。
 
-- 日本語版: アップロード予定（リンクはアップロード後に追加）
-- 韓国語版: アップロード予定
+- 日本語版: https://youtu.be/hpNOtxVqJWA
+- 韓国語版: https://youtu.be/BOvCcQPWQvU
 
 セキュリティツールを入れたのに警告が数百件溜まって誰も見ない状況、よくありますよね。
 このフォルダは、その状況を避けるための実務基準をコードと設定で示します。
