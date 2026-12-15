@@ -15,6 +15,7 @@ C# / .NET / GitHub 関連テーマを中心に、韓国語版・日本語版動�
 | ASP.NET Core 미들웨어 파이프라인 심층 분석 | [YouTube](https://youtu.be/h-EaLk5IG24) | [YouTube](https://youtu.be/V2IHe-cWJOM) | [aspnetcore-middleware](./aspnetcore-middleware) |
 | IIS 보안 이슈 총정리 (2026년 12월) | [YouTube](https://youtu.be/2WAkAPUTzBQ) | [YouTube](https://youtu.be/Y2YKzjZqjL8) | [iis-security-2026](./iis-security-2026) |
 | Java와 C# SAST·DAST 제대로 쓰기 | [YouTube](https://youtu.be/BOvCcQPWQvU) | [YouTube](https://youtu.be/hpNOtxVqJWA) | [sast-dast-java-csharp](./sast-dast-java-csharp) |
+| GitHub Actions 보안 총정리 (Secret·OIDC·GitHub App) | 업로드 예정 | アップロード予定 | [github-actions-secrets](./github-actions-secrets) |
 
 ---
 
@@ -156,3 +157,30 @@ SQLインジェクション・XSS・IDORを防ぐ良いコードは実際にど�
 ## 라이선스 / ライセンス
 
 MIT
+
+
+---
+
+## 4. GitHub Actions 보안 총정리 (Secret·OIDC·GitHub App)
+
+- 한국어판: 업로드 예정
+- 日本語版: アップロード予定
+- 샘플코드: [github-actions-secrets](./github-actions-secrets)
+
+GitHub Actions 최신 동향과 Secret 키 관리를 보안 관점에서 정리합니다.
+Secret은 왜 위험한지(장기 자격증명, 복사본, 권한 과다, 추적 어려움),
+로그 마스킹 한계, fork PR과 `pull_request_target` 함정, 서드파티 액션 SHA 고정,
+OIDC로 클라우드 장기 키 없애기, GitHub App 생성/설치/권한 설정과
+`actions/create-github-app-token` 예제, PAT·GITHUB_TOKEN·App 토큰 비교,
+환경 보호 규칙과 마이그레이션 체크리스트까지 다룹니다.
+자세한 내용은 [github-actions-secrets/README.md](./github-actions-secrets/README.md)를 보세요.
+
+### 日本語
+
+GitHub Actionsの最新動向とSecretキー管理をセキュリティの観点で整理します。
+Secretはなぜ危険か（長期認証情報、コピー、権限過剰、追跡の難しさ）、
+ログマスキングの限界、fork PRと`pull_request_target`の罠、サードパーティアクションのSHA固定、
+OIDCでクラウド長期キーをなくす方法、GitHub Appの作成/インストール/権限設定と
+`actions/create-github-app-token`の例、PAT・GITHUB_TOKEN・Appトークンの比較、
+環境保護ルールと移行チェックリストまで扱います。
+詳しくは[github-actions-secrets/README.md](./github-actions-secrets/README.md)をご覧ください。
