@@ -15,8 +15,8 @@ C# / .NET / GitHub 関連テーマを中心に、韓国語版・日本語版動�
 | ASP.NET Core 미들웨어 파이프라인 심층 분석 | [YouTube](https://youtu.be/h-EaLk5IG24) | [YouTube](https://youtu.be/V2IHe-cWJOM) | [aspnetcore-middleware](./aspnetcore-middleware) |
 | IIS 보안 이슈 총정리 (2026년 12월) | [YouTube](https://youtu.be/2WAkAPUTzBQ) | [YouTube](https://youtu.be/Y2YKzjZqjL8) | [iis-security-2026](./iis-security-2026) |
 | Java와 C# SAST·DAST 제대로 쓰기 | [YouTube](https://youtu.be/BOvCcQPWQvU) | [YouTube](https://youtu.be/hpNOtxVqJWA) | [sast-dast-java-csharp](./sast-dast-java-csharp) |
-| GitHub Actions 보안 총정리 (Secret·OIDC·GitHub App) | 업로드 예정 | アップロード予定 | [github-actions-secrets](./github-actions-secrets) |
-| AI 에이전트 실무 활용법 | 업로드 예정 | アップロード予定 | [ai-agent-productivity](./ai-agent-productivity) |
+| GitHub Actions 보안 총정리 (Secret·OIDC·GitHub App) | [YouTube](https://youtu.be/XOf9leBZizk) | [YouTube](https://youtu.be/4f6QTFoENZI) | [github-actions-secrets](./github-actions-secrets) |
+| AI 에이전트 실무 활용법 | [YouTube](https://youtu.be/jETrax2P_30) | [YouTube](https://youtu.be/a6IuZZwwlr4) | [ai-agent-productivity](./ai-agent-productivity) |
 
 ---
 
