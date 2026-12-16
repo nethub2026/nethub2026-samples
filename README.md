@@ -164,8 +164,8 @@ MIT
 
 ## 4. GitHub Actions 보안 총정리 (Secret·OIDC·GitHub App)
 
-- 한국어판: 업로드 예정
-- 日本語版: アップロード予定
+- 한국어판: https://youtu.be/XOf9leBZizk
+- 日本語版: https://youtu.be/4f6QTFoENZI
 - 샘플코드: [github-actions-secrets](./github-actions-secrets)
 
 GitHub Actions 최신 동향과 Secret 키 관리를 보안 관점에서 정리합니다.
@@ -190,8 +190,8 @@ OIDCでクラウド長期キーをなくす方法、GitHub Appの作成/イン�
 
 ## 5. AI 에이전트 실무 활용법
 
-- 한국어판: 업로드 예정
-- 日本語版: アップロード予定
+- 한국어판: https://youtu.be/jETrax2P_30
+- 日本語版: https://youtu.be/a6IuZZwwlr4
 - 샘플코드: [ai-agent-productivity](./ai-agent-productivity)
 
 AI 에이전트는 조사·구현·테스트·문서화로 끊어진 작업 흐름을 잇는 도구입니다. 작업 지시서 네 칸(목표·맥락·제약·완료 조건), AGENTS.md 규칙 파일, MCP와 최소 권한, 검증 루프, 팀 파일럿과 측정 지표를 다룹니다.
