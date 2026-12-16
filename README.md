@@ -16,6 +16,7 @@ C# / .NET / GitHub 関連テーマを中心に、韓国語版・日本語版動�
 | IIS 보안 이슈 총정리 (2026년 12월) | [YouTube](https://youtu.be/2WAkAPUTzBQ) | [YouTube](https://youtu.be/Y2YKzjZqjL8) | [iis-security-2026](./iis-security-2026) |
 | Java와 C# SAST·DAST 제대로 쓰기 | [YouTube](https://youtu.be/BOvCcQPWQvU) | [YouTube](https://youtu.be/hpNOtxVqJWA) | [sast-dast-java-csharp](./sast-dast-java-csharp) |
 | GitHub Actions 보안 총정리 (Secret·OIDC·GitHub App) | 업로드 예정 | アップロード予定 | [github-actions-secrets](./github-actions-secrets) |
+| AI 에이전트 실무 활용법 | 업로드 예정 | アップロード予定 | [ai-agent-productivity](./ai-agent-productivity) |
 
 ---
 
@@ -184,3 +185,15 @@ OIDCでクラウド長期キーをなくす方法、GitHub Appの作成/イン�
 `actions/create-github-app-token`の例、PAT・GITHUB_TOKEN・Appトークンの比較、
 環境保護ルールと移行チェックリストまで扱います。
 詳しくは[github-actions-secrets/README.md](./github-actions-secrets/README.md)をご覧ください。
+
+---
+
+## 5. AI 에이전트 실무 활용법
+
+- 한국어판: 업로드 예정
+- 日本語版: アップロード予定
+- 샘플코드: [ai-agent-productivity](./ai-agent-productivity)
+
+AI 에이전트는 조사·구현·테스트·문서화로 끊어진 작업 흐름을 잇는 도구입니다. 작업 지시서 네 칸(목표·맥락·제약·완료 조건), AGENTS.md 규칙 파일, MCP와 최소 권한, 검증 루프, 팀 파일럿과 측정 지표를 다룹니다.
+
+AIエージェントは調査・実装・テスト・ドキュメント化で分断された作業の流れをつなぐ道具です。作業指示書の四つの欄、AGENTS.md、MCPと最小権限、検証ループ、チームパイロットと測定指標を扱います。
