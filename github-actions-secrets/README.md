@@ -1,7 +1,7 @@
 # GitHub Actions 보안 총정리 / GitHub Actionsセキュリティ総まとめ
 
 YouTube 채널 개발노동자(@nethub2026) 영상 샘플코드입니다.
-한국어판·일본어판 영상 링크는 업로드 후 추가됩니다.
+한국어판: https://youtu.be/XOf9leBZizk / 일본어판: https://youtu.be/4f6QTFoENZI
 
 GitHub Actions 최신 동향과 함께 Secret 키 관리를 보안 관점에서 정리합니다.
 핵심 질문은 세 가지입니다. Secret은 안 좋은가? 왜 안 좋은가?
